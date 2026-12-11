@@ -1,0 +1,13 @@
+﻿{
+  "Character": "Mage",
+  "Map": "Castle",
+  "Position": {
+    "x": 5,
+    "y": 15
+  },
+  "Health": 80,
+  "Inventory": [
+    "Staff",
+    "Book"
+  ]
+}

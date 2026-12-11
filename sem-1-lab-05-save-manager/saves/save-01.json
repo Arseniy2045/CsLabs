@@ -1,0 +1,14 @@
+﻿{
+  "Character": "Knight",
+  "Map": "Forest",
+  "Position": {
+    "x": 10,
+    "y": 20
+  },
+  "Health": 100,
+  "Inventory": [
+    "Sword",
+    "Shield",
+    "Potion"
+  ]
+}
